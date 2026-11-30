@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/ab3c110c-c31c-46fb-b9d8-4393271ad805?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # A.T.L.A.S. - Apex Telemetry & Lap Analysis System (Project Lean Line)
 
 A.T.L.A.S. is a bare-metal system it revolves around track-day with ur superbikes. It calculates ur lean angles, track positioning using **GPS**, and lap times at a frequency of 100Hz, it logs the data directly to your MicroSD card and visualizes the daya in custom PyQt5 Dashboard.
